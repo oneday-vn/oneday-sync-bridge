@@ -1,0 +1,9 @@
+{
+  "site_url": "https://your-wordpress-site.com",
+  "token": "PASTE_TOKEN_FROM_WP_ADMIN_SETTINGS_ONEDAY_SYNC",
+  "local_wp_root": "D:/laragon/www/your-site",
+  "theme_slug": "your-child-theme",
+  "local_urls": [
+    "http://localhost/your-site"
+  ]
+}
